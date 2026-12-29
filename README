@@ -1,0 +1,27 @@
+BOT VIPER - COMO RODAR
+
+1. Crie seu bot no @BotFather e pegue o TOKEN NOVO
+   Nunca mande o token pra ninguém.
+
+2. Abra o arquivo bot_viper.py e preencha no topo:
+   TOKEN = "SEU_TOKEN_NOVO_AQUI"
+   ADM_ID = seu ID numerico
+   CHANNEL_ID = ID do grupo/canal, ex: -1001234567890
+   SUPORTE_URL = seu link de suporte
+   SITE_URL = seu link do site
+
+3. Instale as dependências:
+   pip install -r requirements.txt
+
+4. Rode o bot:
+   python bot_viper.py
+
+5. No grupo:
+   /ligar = liga o aviso fixado a cada 3 minutos
+   /desligar = desliga o aviso
+   /start = boas-vindas
+   /regras = regras do grupo
+   /suporte = botão de suporte
+   /fixar SEU AVISO = fixa um aviso manual
+
+OBS: O bot precisa ser ADM no grupo pra conseguir fixar mensagem.
